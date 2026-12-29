@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2.7.2",
-  "size": 39764630,
-  "sha256": "d90186227cec83af8a1bf69594c98e0ba7b0669c20d706323cc6b90392fee35c",
-  "zh": "新增一鍵更新，僅更新已安裝的模組。關閉遊戲後自動備份及安裝。",
-  "en": "One-click updates for installed modules only. Backup and installation start after you exit the game."
+  "version": "2.7.3",
+  "size": 40378634,
+  "sha256": "6a08e22303c81fc27493624f2292ec81c776b7a34eafe60e53f0c318a5fc49fc",
+  "zh": "手機最低亮度 1%，手機及安卓機低亮度可再調暗。更新崩潰紀錄、安卓機回站處理及錄影功能。Quest 3 手把互動為測試功能。",
+  "en": "Lower phone and head unit brightness, improved crash reports, head unit reset handling and recording changes. Quest 3 controller support is experimental."
 }
