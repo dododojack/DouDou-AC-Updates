@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2.7.6",
-  "size": 39843802,
-  "sha256": "eab638304da4b1af23a0ffeb84b5f233c63644face1794b3df0bbebf2129e589",
-  "zh": "音樂喇叭、棒球擊倒與自拋自打。舊更新器失敗請先手動安裝。",
-  "en": "Musical horns and baseball improvements. Install manually if the old updater fails."
+  "version": "2.7.7",
+  "size": 39847294,
+  "sha256": "af90fea1278c70cf4c1c5b597bfdea592d1185c90880c447c8c033d5174bf4ee",
+  "zh": "電話與快傳重試、每車獨立國旗、Spotify 桌面版比對 YouTube 同聽。多人待實測。",
+  "en": "Phone and Nearby retries, independent flags and Spotify-to-YouTube matching. Live testing pending."
 }
