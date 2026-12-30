@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2.7.4",
-  "size": 39840887,
-  "sha256": "7c35b1b78b975e16b16ccdb50418c53e4dc1533c69b52ec9d851c044b7bafdab",
-  "zh": "新增多人車旗同步、瞬移副駕、手機縮放與車窗隔音。雙方需更新，真人連線仍待驗證。Spotify 音量助手請另裝安卓機包。",
-  "en": "Synced flags, passenger jump, phone sizing and window audio. Both players need the update. Multiplayer simulation only. Spotify volume helper requires the standalone Head Unit."
+  "version": "2.7.5",
+  "size": 39841392,
+  "sha256": "b94c5651a6f2f87d10d13ce2c56fe44853bf989a1efd2a31042b953187811878",
+  "zh": "調整 CSP 0.2.11 車機 YouTube 搜尋輸入。若仍無法輸入，請用鍵盤按鈕貼上搜尋。待實機驗證。",
+  "en": "YouTube search input changes for CSP 0.2.11. Use KB to paste a query if needed. Live testing pending."
 }
