@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2.7.3",
-  "size": 40378634,
-  "sha256": "6a08e22303c81fc27493624f2292ec81c776b7a34eafe60e53f0c318a5fc49fc",
-  "zh": "手機最低亮度 1%，手機及安卓機低亮度可再調暗。更新崩潰紀錄、安卓機回站處理及錄影功能。Quest 3 手把互動為測試功能。",
-  "en": "Lower phone and head unit brightness, improved crash reports, head unit reset handling and recording changes. Quest 3 controller support is experimental."
+  "version": "2.7.4",
+  "size": 39840887,
+  "sha256": "7c35b1b78b975e16b16ccdb50418c53e4dc1533c69b52ec9d851c044b7bafdab",
+  "zh": "新增多人車旗同步、瞬移副駕、手機縮放與車窗隔音。雙方需更新，真人連線仍待驗證。Spotify 音量助手請另裝安卓機包。",
+  "en": "Synced flags, passenger jump, phone sizing and window audio. Both players need the update. Multiplayer simulation only. Spotify volume helper requires the standalone Head Unit."
 }
