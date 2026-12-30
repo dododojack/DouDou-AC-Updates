@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2.7.7",
-  "size": 39847294,
-  "sha256": "af90fea1278c70cf4c1c5b597bfdea592d1185c90880c447c8c033d5174bf4ee",
-  "zh": "電話與快傳重試、每車獨立國旗、Spotify 桌面版比對 YouTube 同聽。多人待實測。",
-  "en": "Phone and Nearby retries, independent flags and Spotify-to-YouTube matching. Live testing pending."
+  "version": "2.7.8",
+  "size": 39948532,
+  "sha256": "92744e3cf234710356ef7a38ffec1a990e0fb4f59cc30f7a8c321b13e6cd94ed",
+  "zh": "步行手持物、手機回拍、GoPro 避震、窗框和尾翼座位。",
+  "en": "Walking grips, rear-facing phone camera, GoPro suspension motion and passenger seats."
 }
