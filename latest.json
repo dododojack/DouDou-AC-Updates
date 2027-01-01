@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2.8.0",
-  "size": 40150420,
-  "sha256": "5d4fd97a522fd92c85623d3547807580bfcb25443e47029a48daf472b922192b",
-  "zh": "連線走路平滑化、選單收合、後車廂動畫與轉軸調整。Spotify / Apple Music 桌面音響請另裝 2.8.0 車機包。快傳（測試中）、手機放大、遊戲內看錄影、兩面布料國旗，車門殘影可能改善。",
-  "en": "Smoother remote walking, collapsible menus and updated trunk animations. Spotify / Apple Music requires the separate 2.8.0 Head Unit pack. Quick Send (testing), phone zoom, video playback, independent cloth flags and a possible fix for rear glass blur."
+  "version": "2.9.0",
+  "size": 41272024,
+  "sha256": "7be322d8ba8e0702379358ff2d0b5f08119517a87eec5043618a05874858f1d5",
+  "zh": "新增打架（拳擊、手槍）、把駕駛拖下車、遊戲內車牌、手電筒同步、車上往後拍、CSP 0.3.1 重播輸出。改善漏資料伺服器的走路、電話和乘客顯示。雙方都要更新。",
+  "en": "New: fighting (boxing, pistol), dragging drivers out, in-game licence plates, synced torch, rear phone photos in the car and replay export on CSP 0.3.1. Better walking, calls and passengers on lossy servers. Both players need it."
 }
