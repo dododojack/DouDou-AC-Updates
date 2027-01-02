@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2.9.0",
-  "size": 41272024,
-  "sha256": "7be322d8ba8e0702379358ff2d0b5f08119517a87eec5043618a05874858f1d5",
-  "zh": "新增打架（拳擊、手槍）、把駕駛拖下車、遊戲內車牌、手電筒同步、車上往後拍、CSP 0.3.1 重播輸出。改善漏資料伺服器的走路、電話和乘客顯示。雙方都要更新。",
-  "en": "New: fighting (boxing, pistol), dragging drivers out, in-game licence plates, synced torch, rear phone photos in the car and replay export on CSP 0.3.1. Better walking, calls and passengers on lossy servers. Both players need it."
+  "version": "2.9.1",
+  "size": 41308598,
+  "sha256": "889847d57221e602eaff13d4be3252ad93a7fc17637f3b90645070507aa97610",
+  "zh": "新增原地扶正（翻車、卡牆）和按鍵衝突說明。修好拖吊車、YouTube 只放聲音、選單收合、拳頭和手槍姿勢，慢的伺服器同步更穩。",
+  "en": "New: put a flipped or stuck car back, and help for key clashes. Fixed towing, YouTube audio only, folding the menu, fist and pistol poses. Steadier sync on slow servers."
 }
